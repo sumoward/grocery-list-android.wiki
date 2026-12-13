@@ -10,6 +10,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Package layout (`data/`, `domain/`, `ui/`, `work/`), Room database, and Mermaid data flow
 - **[Usage and FAQ](Usage-and-FAQ)** — Repeating items, "What am I forgetting?", WhatsApp sharing/import, Irish supermarket links, and roadmap
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Pure-Kotlin domain separation, WorkManager recurrence testing, and server-free WhatsApp sharing
+
 ## What Was Explored Here
 
 - Clean separation between pure Kotlin domain logic (`domain/`) and Android Room/Compose layers so core rules stay fast to unit test on the JVM
